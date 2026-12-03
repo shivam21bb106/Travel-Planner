@@ -1,0 +1,2269 @@
+[
+  {
+    "id": "manali",
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 12000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Manali in Himachal Pradesh, with time to explore Solang Valley and Old Manali.",
+    "attractions": [
+      "Solang Valley",
+      "Old Manali",
+      "Hadimba Temple"
+    ],
+    "image": "/images/manali/cover.jpg",
+    "gallery": [
+      "/images/manali/cover.jpg"
+    ],
+    "hiddenGem": false,
+    "funFact": "Hadimba Temple is known for its tiered wooden roof and stands in a cedar grove in Manali."
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature",
+      "Party"
+    ],
+    "budget": 15000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food",
+      "Water sports",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Goa in Goa, with time to explore Old Goa and Palolem Beach.",
+    "attractions": [
+      "Old Goa",
+      "Palolem Beach",
+      "Fontainhas"
+    ],
+    "image": "/images/goa/cover.jpg",
+    "gallery": [
+      "/images/goa/cover.jpg"
+    ],
+    "hiddenGem": false,
+    "funFact": "Old Goa's churches and convents are a UNESCO World Heritage Site."
+  },
+  {
+    "id": "kasol",
+    "name": "Kasol",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Camping"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Kasol in Himachal Pradesh, with time to explore Parvati River and Chalal.",
+    "attractions": [
+      "Parvati River",
+      "Chalal",
+      "Manikaran"
+    ],
+    "image": "/images/kasol/cover.jpg",
+    "gallery": [
+      "/images/kasol/cover.jpg"
+    ],
+    "hiddenGem": true,
+    "funFact": "Kasol sits beside the Parvati River, which also gives the surrounding valley its name."
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 10000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Jaipur in Rajasthan, with time to explore Amber Fort and City Palace.",
+    "attractions": [
+      "Amber Fort",
+      "City Palace",
+      "Jantar Mantar"
+    ],
+    "image": "/images/jaipur/cover.jpg",
+    "gallery": [
+      "/images/jaipur/cover.jpg"
+    ],
+    "hiddenGem": false,
+    "funFact": "Jaipur's Jantar Mantar is a UNESCO-listed observatory with enormous masonry instruments for tracking the sky."
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 13000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Udaipur in Rajasthan, with time to explore City Palace and Lake Pichola.",
+    "attractions": [
+      "City Palace",
+      "Lake Pichola",
+      "Bagore Ki Haveli"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Udaipur's City Palace and Lake Pichola sit side by side, so you can see the palace from the water."
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Water sports"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Rishikesh in Uttarakhand, with time to explore Triveni Ghat and Neer Garh Waterfall.",
+    "attractions": [
+      "Triveni Ghat",
+      "Neer Garh Waterfall",
+      "Beatles Ashram"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Rishikesh's Beatles Ashram takes its nickname from the band's 1968 stay."
+  },
+  {
+    "id": "leh",
+    "name": "Leh",
+    "state": "Ladakh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 28000,
+    "minDays": 5,
+    "maxDays": 9,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "June",
+      "July",
+      "August",
+      "September"
+    ],
+    "description": "Discover Leh in Ladakh, with time to explore Leh Palace and Shanti Stupa.",
+    "attractions": [
+      "Leh Palace",
+      "Shanti Stupa",
+      "Thiksey Monastery"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Leh Palace overlooks the city, while the white Shanti Stupa is visible from a different hillside."
+  },
+  {
+    "id": "spiti-valley",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 24000,
+    "minDays": 6,
+    "maxDays": 10,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Camping"
+    ],
+    "bestMonths": [
+      "June",
+      "July",
+      "August",
+      "September"
+    ],
+    "description": "Discover Spiti Valley in Himachal Pradesh, with time to explore Key Monastery and Kibber.",
+    "attractions": [
+      "Key Monastery",
+      "Kibber",
+      "Dhankar"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Some of Spiti's best-known sights are hilltop monasteries, including Key and Dhankar."
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar",
+    "state": "Kerala",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 11000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Munnar in Kerala, with time to explore Eravikulam National Park and Tea Museum.",
+    "attractions": [
+      "Eravikulam National Park",
+      "Tea Museum",
+      "Mattupetty Dam"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Munnar has a museum dedicated to tea, one of the crops that shapes its hillsides."
+  },
+  {
+    "id": "coorg",
+    "name": "Coorg",
+    "state": "Karnataka",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 12000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Coorg in Karnataka, with time to explore Abbey Falls and Madikeri Fort.",
+    "attractions": [
+      "Abbey Falls",
+      "Madikeri Fort",
+      "Raja’s Seat"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Coorg is another name for Kodagu, and Madikeri is its main town."
+  },
+  {
+    "id": "gokarna",
+    "name": "Gokarna",
+    "state": "Karnataka",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Gokarna in Karnataka, with time to explore Om Beach and Kudle Beach.",
+    "attractions": [
+      "Om Beach",
+      "Kudle Beach",
+      "Mahabaleshwar Temple"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Gokarna's Om Beach is named for a shoreline said to resemble the Om symbol."
+  },
+  {
+    "id": "varkala",
+    "name": "Varkala",
+    "state": "Kerala",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 10000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Varkala in Kerala, with time to explore Varkala Cliff and Papanasam Beach.",
+    "attractions": [
+      "Varkala Cliff",
+      "Papanasam Beach",
+      "Janardanaswamy Temple"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Varkala's cliff rises directly behind Papanasam Beach, giving visitors views of the coast from above."
+  },
+  {
+    "id": "shillong",
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 15000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Shillong in Meghalaya, with time to explore Ward’s Lake and Shillong Peak.",
+    "attractions": [
+      "Ward’s Lake",
+      "Shillong Peak",
+      "Don Bosco Museum"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Shillong has a museum dedicated to the cultures of Northeast India."
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 14000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Darjeeling in West Bengal, with time to explore Tiger Hill and Batasia Loop.",
+    "attractions": [
+      "Tiger Hill",
+      "Batasia Loop",
+      "Padmaja Naidu Himalayan Zoological Park"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "The Darjeeling Himalayan Railway is one of the UNESCO-listed Mountain Railways of India."
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Hampi in Karnataka, with time to explore Virupaksha Temple and Vittala Temple.",
+    "attractions": [
+      "Virupaksha Temple",
+      "Vittala Temple",
+      "Lotus Mahal"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Hampi was the capital of the Vijayanagara Empire, and its surviving monuments are UNESCO-listed."
+  },
+  {
+    "id": "jaisalmer",
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "country": "India",
+    "type": "Deserts",
+    "moods": [
+      "Adventure",
+      "Culture",
+      "Nature"
+    ],
+    "budget": 13000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Camping"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Jaisalmer in Rajasthan, with time to explore Jaisalmer Fort and Sam Sand Dunes.",
+    "attractions": [
+      "Jaisalmer Fort",
+      "Sam Sand Dunes",
+      "Patwon Ki Haveli"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Jaisalmer Fort was built from yellow sandstone, which gives it a golden color in sunlight."
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Varanasi in Uttar Pradesh, with time to explore Dashashwamedh Ghat and Sarnath.",
+    "attractions": [
+      "Dashashwamedh Ghat",
+      "Sarnath",
+      "Assi Ghat"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Varanasi's famous ghats are flights of steps leading down to the Ganges."
+  },
+  {
+    "id": "ooty",
+    "name": "Ooty",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 10000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Ooty in Tamil Nadu, with time to explore Botanical Garden and Nilgiri Mountain Railway.",
+    "attractions": [
+      "Botanical Garden",
+      "Nilgiri Mountain Railway",
+      "Ooty Lake"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Ooty's Nilgiri Mountain Railway is one of the UNESCO-listed Mountain Railways of India."
+  },
+  {
+    "id": "wayanad",
+    "name": "Wayanad",
+    "state": "Kerala",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 11000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Wayanad in Kerala, with time to explore Edakkal Caves and Banasura Sagar Dam.",
+    "attractions": [
+      "Edakkal Caves",
+      "Banasura Sagar Dam",
+      "Pookode Lake"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Wayanad's Edakkal Caves are known for rock engravings."
+  },
+  {
+    "id": "andaman-islands",
+    "name": "Andaman Islands",
+    "state": "Andaman and Nicobar Islands",
+    "country": "India",
+    "type": "Islands",
+    "moods": [
+      "Chill",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 35000,
+    "minDays": 6,
+    "maxDays": 10,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Sightseeing",
+      "Water sports"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Andaman Islands in Andaman and Nicobar Islands, with time to explore Radhanagar Beach and Cellular Jail.",
+    "attractions": [
+      "Radhanagar Beach",
+      "Cellular Jail",
+      "Neil Island"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Cellular Jail is in Port Blair, which was renamed Sri Vijaya Puram in 2024."
+  },
+  {
+    "id": "amritsar",
+    "name": "Amritsar",
+    "state": "Punjab",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Amritsar in Punjab, with time to explore Golden Temple and Jallianwala Bagh.",
+    "attractions": [
+      "Golden Temple",
+      "Jallianwala Bagh",
+      "Partition Museum"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "The Golden Temple's sanctum sits in the middle of a pool and is reached by a causeway."
+  },
+  {
+    "id": "pondicherry",
+    "name": "Pondicherry",
+    "state": "Puducherry",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 10000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Pondicherry in Puducherry, with time to explore Promenade Beach and White Town.",
+    "attractions": [
+      "Promenade Beach",
+      "White Town",
+      "Botanical Garden"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Pondicherry is also known as Puducherry, and White Town preserves streetscapes from the French colonial period."
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "type": "Cities",
+    "moods": [
+      "Culture",
+      "Party",
+      "Chill"
+    ],
+    "budget": 11000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Local food",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Chennai in Tamil Nadu, with time to explore Kapaleeshwarar Temple and Marina Beach.",
+    "attractions": [
+      "Kapaleeshwarar Temple",
+      "Marina Beach",
+      "Government Museum"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Chennai's Government Museum is in Egmore, inland from its famous Marina Beach."
+  },
+  {
+    "id": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "type": "Cities",
+    "moods": [
+      "Culture",
+      "Party",
+      "Chill"
+    ],
+    "budget": 16000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Local food",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Mumbai in Maharashtra, with time to explore Gateway of India and Marine Drive.",
+    "attractions": [
+      "Gateway of India",
+      "Marine Drive",
+      "Elephanta Caves"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "The Elephanta Caves are on an island in Mumbai Harbour and are a UNESCO World Heritage Site."
+  },
+  {
+    "id": "kolkata",
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "country": "India",
+    "type": "Cities",
+    "moods": [
+      "Culture",
+      "Party",
+      "Chill"
+    ],
+    "budget": 12000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Local food",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Kolkata in West Bengal, with time to explore Victoria Memorial and Indian Museum.",
+    "attractions": [
+      "Victoria Memorial",
+      "Indian Museum",
+      "Howrah Bridge"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Kolkata's Victoria Memorial was built in white marble and now houses a museum."
+  },
+  {
+    "id": "hyderabad",
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "type": "Cities",
+    "moods": [
+      "Culture",
+      "Party",
+      "Chill"
+    ],
+    "budget": 12000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Local food",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Hyderabad in Telangana, with time to explore Charminar and Golconda Fort.",
+    "attractions": [
+      "Charminar",
+      "Golconda Fort",
+      "Salar Jung Museum"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Charminar's name refers to its four minarets."
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru",
+    "state": "Karnataka",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Mysuru in Karnataka, with time to explore Mysore Palace and Chamundi Hills.",
+    "attractions": [
+      "Mysore Palace",
+      "Chamundi Hills",
+      "Devaraja Market"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Mysore Palace stands at the center of Mysuru, while Chamundi Hills rise outside the city center."
+  },
+  {
+    "id": "kochi",
+    "name": "Kochi",
+    "state": "Kerala",
+    "country": "India",
+    "type": "Cities",
+    "moods": [
+      "Culture",
+      "Party",
+      "Chill"
+    ],
+    "budget": 11000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Local food",
+      "Nightlife"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Kochi in Kerala, with time to explore Fort Kochi and Mattancherry Palace.",
+    "attractions": [
+      "Fort Kochi",
+      "Mattancherry Palace",
+      "Jew Town"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "Kochi's Mattancherry Palace is also called the Dutch Palace."
+  },
+  {
+    "id": "alappuzha",
+    "name": "Alappuzha",
+    "state": "Kerala",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 13000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Alappuzha in Kerala, with time to explore Alappuzha Beach and Vembanad Lake.",
+    "attractions": [
+      "Alappuzha Beach",
+      "Vembanad Lake",
+      "Krishnapuram Palace"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "In Alappuzha, both the Arabian Sea coast and the Vembanad backwaters are part of the landscape."
+  },
+  {
+    "id": "agra",
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Agra in Uttar Pradesh, with time to explore Taj Mahal and Agra Fort.",
+    "attractions": [
+      "Taj Mahal",
+      "Agra Fort",
+      "Mehtab Bagh"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": false,
+    "funFact": "The Taj Mahal stands on the Yamuna River, and Mehtab Bagh offers views from the opposite bank."
+  },
+  {
+    "id": "orchha",
+    "name": "Orchha",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 6000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Orchha in Madhya Pradesh, with time to explore Orchha Fort and Ram Raja Temple.",
+    "attractions": [
+      "Orchha Fort",
+      "Ram Raja Temple",
+      "Betwa Cenotaphs"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Orchha's cenotaphs line the Betwa River."
+  },
+  {
+    "id": "khajuraho",
+    "name": "Khajuraho",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Khajuraho in Madhya Pradesh, with time to explore Western Group of Temples and Archaeological Museum.",
+    "attractions": [
+      "Western Group of Temples",
+      "Archaeological Museum",
+      "Raneh Falls"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Khajuraho's temple groups are listed as a UNESCO World Heritage Site."
+  },
+  {
+    "id": "pachmarhi",
+    "name": "Pachmarhi",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 10000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Pachmarhi in Madhya Pradesh, with time to explore Bee Falls and Jata Shankar.",
+    "attractions": [
+      "Bee Falls",
+      "Jata Shankar",
+      "Dhoopgarh"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Pachmarhi's Dhoopgarh is the highest point of the Satpura Range."
+  },
+  {
+    "id": "kanha",
+    "name": "Kanha",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 18000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing",
+      "Wildlife safari"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Kanha in Madhya Pradesh, with time to explore Kanha National Park and Bamni Dadar.",
+    "attractions": [
+      "Kanha National Park",
+      "Bamni Dadar",
+      "Kanha Museum"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Kanha played a major role in conserving the hard-ground barasingha, a type of swamp deer."
+  },
+  {
+    "id": "bandhavgarh",
+    "name": "Bandhavgarh",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 19000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing",
+      "Wildlife safari"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Bandhavgarh in Madhya Pradesh, with time to explore Tala Zone and Magadhi Zone.",
+    "attractions": [
+      "Tala Zone",
+      "Magadhi Zone",
+      "Bandhavgarh Fort"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Bandhavgarh National Park takes its name from a hilltop fort."
+  },
+  {
+    "id": "ranthambore",
+    "name": "Ranthambore",
+    "state": "Rajasthan",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 16000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing",
+      "Wildlife safari"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Ranthambore in Rajasthan, with time to explore Ranthambore National Park and Ranthambore Fort.",
+    "attractions": [
+      "Ranthambore National Park",
+      "Ranthambore Fort",
+      "Padam Talao"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Ranthambore Fort is part of the UNESCO-listed Hill Forts of Rajasthan and sits within the national park."
+  },
+  {
+    "id": "kaziranga",
+    "name": "Kaziranga",
+    "state": "Assam",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 17000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing",
+      "Wildlife safari"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Kaziranga in Assam, with time to explore Kaziranga National Park and Kohora Range.",
+    "attractions": [
+      "Kaziranga National Park",
+      "Kohora Range",
+      "Orchid and Biodiversity Park"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Kaziranga is a UNESCO World Heritage Site known for its greater one-horned rhinoceroses."
+  },
+  {
+    "id": "majuli",
+    "name": "Majuli",
+    "state": "Assam",
+    "country": "India",
+    "type": "Islands",
+    "moods": [
+      "Chill",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Sightseeing"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Majuli in Assam, with time to explore Kamalabari Satra and Auniati Satra.",
+    "attractions": [
+      "Kamalabari Satra",
+      "Auniati Satra",
+      "Samaguri Satra"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Majuli is a river island in the Brahmaputra. Its satras are religious and cultural institutions."
+  },
+  {
+    "id": "ziro",
+    "name": "Ziro",
+    "state": "Arunachal Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 16000,
+    "minDays": 4,
+    "maxDays": 8,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Ziro in Arunachal Pradesh, with time to explore Hong Village and Tarin Fish Farm.",
+    "attractions": [
+      "Hong Village",
+      "Tarin Fish Farm",
+      "Kile Pakho"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Ziro Valley is home to Apatani communities who cultivate rice and fish together in paddy fields."
+  },
+  {
+    "id": "tawang",
+    "name": "Tawang",
+    "state": "Arunachal Pradesh",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 22000,
+    "minDays": 5,
+    "maxDays": 9,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Tawang in Arunachal Pradesh, with time to explore Tawang Monastery and Sela Pass.",
+    "attractions": [
+      "Tawang Monastery",
+      "Sela Pass",
+      "Tawang War Memorial"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Tawang Monastery is also known as Galden Namgey Lhatse."
+  },
+  {
+    "id": "gangtok",
+    "name": "Gangtok",
+    "state": "Sikkim",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 15000,
+    "minDays": 4,
+    "maxDays": 8,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Gangtok in Sikkim, with time to explore Rumtek Monastery and MG Marg.",
+    "attractions": [
+      "Rumtek Monastery",
+      "MG Marg",
+      "Enchey Monastery"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Gangtok's MG Marg is a pedestrian street."
+  },
+  {
+    "id": "pelling",
+    "name": "Pelling",
+    "state": "Sikkim",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 13000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Pelling in Sikkim, with time to explore Pemayangtse Monastery and Rabdentse Ruins.",
+    "attractions": [
+      "Pemayangtse Monastery",
+      "Rabdentse Ruins",
+      "Khecheopalri Lake"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "From Pelling, visitors can explore the ruins of Rabdentse, a former capital of Sikkim."
+  },
+  {
+    "id": "mussoorie",
+    "name": "Mussoorie",
+    "state": "Uttarakhand",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 10000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Mussoorie in Uttarakhand, with time to explore Camel’s Back Road and Gun Hill.",
+    "attractions": [
+      "Camel’s Back Road",
+      "Gun Hill",
+      "Landour"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Landour sits above Mussoorie and grew around a British-era cantonment."
+  },
+  {
+    "id": "nainital",
+    "name": "Nainital",
+    "state": "Uttarakhand",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 11000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Nainital in Uttarakhand, with time to explore Naini Lake and Snow View.",
+    "attractions": [
+      "Naini Lake",
+      "Snow View",
+      "Naina Devi Temple"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Nainital grew around Naini Lake, which still sits at the center of the town."
+  },
+  {
+    "id": "binsar",
+    "name": "Binsar",
+    "state": "Uttarakhand",
+    "country": "India",
+    "type": "Forests",
+    "moods": [
+      "Wildlife",
+      "Nature",
+      "Adventure"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Relaxation",
+      "Sightseeing"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Binsar in Uttarakhand, with time to explore Binsar Wildlife Sanctuary and Zero Point.",
+    "attractions": [
+      "Binsar Wildlife Sanctuary",
+      "Zero Point",
+      "Binsar Mahadev Temple"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Binsar's Zero Point is a viewpoint within the wildlife sanctuary."
+  },
+  {
+    "id": "chopta",
+    "name": "Chopta",
+    "state": "Uttarakhand",
+    "country": "India",
+    "type": "Mountains",
+    "moods": [
+      "Adventure",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 9000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple"
+    ],
+    "activities": [
+      "Trekking",
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Camping"
+    ],
+    "bestMonths": [
+      "March",
+      "April",
+      "May",
+      "October",
+      "November"
+    ],
+    "description": "Discover Chopta in Uttarakhand, with time to explore Tungnath and Chandrashila.",
+    "attractions": [
+      "Tungnath",
+      "Chandrashila",
+      "Deoria Tal"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "The walk from Chopta to Chandrashila passes Tungnath Temple."
+  },
+  {
+    "id": "bikaner",
+    "name": "Bikaner",
+    "state": "Rajasthan",
+    "country": "India",
+    "type": "Deserts",
+    "moods": [
+      "Adventure",
+      "Culture",
+      "Nature"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Bikaner in Rajasthan, with time to explore Junagarh Fort and Rampuria Havelis.",
+    "attractions": [
+      "Junagarh Fort",
+      "Rampuria Havelis",
+      "National Research Centre on Camel"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Bikaner is home to India's National Research Centre on Camel."
+  },
+  {
+    "id": "little-rann-of-kutch",
+    "name": "Little Rann of Kutch",
+    "state": "Gujarat",
+    "country": "India",
+    "type": "Deserts",
+    "moods": [
+      "Adventure",
+      "Culture",
+      "Nature"
+    ],
+    "budget": 14000,
+    "minDays": 3,
+    "maxDays": 5,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing",
+      "Local food",
+      "Wildlife safari"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Little Rann of Kutch in Gujarat, with time to explore Indian Wild Ass Sanctuary and Dasada.",
+    "attractions": [
+      "Indian Wild Ass Sanctuary",
+      "Dasada",
+      "Bajana"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "The Little Rann of Kutch is a salt flat that provides habitat for the Indian wild ass."
+  },
+  {
+    "id": "diu",
+    "name": "Diu",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 9000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Diu in Dadra and Nagar Haveli and Daman and Diu, with time to explore Diu Fort and Nagoa Beach.",
+    "attractions": [
+      "Diu Fort",
+      "Nagoa Beach",
+      "Naida Caves"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Diu Fort projects into the sea, and Naida Caves lie close to Diu town."
+  },
+  {
+    "id": "lakshadweep",
+    "name": "Lakshadweep",
+    "state": "Lakshadweep",
+    "country": "India",
+    "type": "Islands",
+    "moods": [
+      "Chill",
+      "Nature",
+      "Romantic"
+    ],
+    "budget": 38000,
+    "minDays": 5,
+    "maxDays": 9,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Sightseeing",
+      "Water sports"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February",
+      "March"
+    ],
+    "description": "Discover Lakshadweep in Lakshadweep, with time to explore Agatti and Bangaram.",
+    "attractions": [
+      "Agatti",
+      "Bangaram",
+      "Kavaratti"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Lakshadweep's low-lying islands and reefs include coral atolls."
+  },
+  {
+    "id": "mahabalipuram",
+    "name": "Mahabalipuram",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "type": "Heritage",
+    "moods": [
+      "Culture",
+      "Spiritual",
+      "Romantic"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Mahabalipuram in Tamil Nadu, with time to explore Shore Temple and Pancha Rathas.",
+    "attractions": [
+      "Shore Temple",
+      "Pancha Rathas",
+      "Arjuna’s Penance"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Mahabalipuram's Shore Temple and Pancha Rathas are part of a UNESCO World Heritage Site."
+  },
+  {
+    "id": "dhanushkodi",
+    "name": "Dhanushkodi",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "type": "Beaches",
+    "moods": [
+      "Chill",
+      "Romantic",
+      "Nature"
+    ],
+    "budget": 8000,
+    "minDays": 2,
+    "maxDays": 4,
+    "travelWith": [
+      "Solo",
+      "Friends",
+      "Couple",
+      "Family"
+    ],
+    "activities": [
+      "Relaxation",
+      "Photography",
+      "Local food"
+    ],
+    "bestMonths": [
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "description": "Discover Dhanushkodi in Tamil Nadu, with time to explore Dhanushkodi Beach and Arichal Munai.",
+    "attractions": [
+      "Dhanushkodi Beach",
+      "Arichal Munai",
+      "Dhanushkodi ruins"
+    ],
+    "image": "",
+    "gallery": [],
+    "hiddenGem": true,
+    "funFact": "Dhanushkodi's ruins recall a town devastated by a cyclone in 1964."
+  }
+]

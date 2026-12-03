@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340">
+<defs><linearGradient id="orange" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffab52"/><stop offset="1" stop-color="#e77123"/></linearGradient><linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b6d3c7"/><stop offset="1" stop-color="#406570"/></linearGradient></defs>
+<ellipse cx="240" cy="320" rx="184" ry="13" fill="#102f40" opacity=".18"/>
+<g stroke="#102f40" stroke-width="6" stroke-linejoin="round">
+<rect x="115" y="259" width="50" height="65" rx="15" fill="#202020"/><rect x="315" y="259" width="50" height="65" rx="15" fill="#202020"/>
+<path d="M125 78V62h230v16M146 46v18m188-18v18" fill="none"/>
+<rect x="146" y="22" width="188" height="38" rx="16" fill="#e9b44c"/><path d="M174 23v36m131-36v36" stroke="#a45229"/>
+<path d="M112 179 82 165v-14q0-13 15-13h17m254 41 30-14v-14q0-13-15-13h-17" fill="#fffdf5"/>
+<path d="M112 113q5-33 37-40h182q32 7 37 40l19 74v87q0 24-24 24H117q-24 0-24-24v-87z" fill="#fff8df"/>
+<path d="M94 175q67-15 146 47 79-62 146-47v97q0 25-23 25H117q-23 0-23-25z" fill="url(#orange)"/>
+<path d="M141 103h198q13 5 15 18l9 40q1 12-11 13l-53-1-59 29-59-29-53 1q-12-1-11-13l9-40q2-13 15-18z" fill="url(#glass)"/>
+<path d="M240 104v96m-101-33 67-14m136 14-67-14" fill="none"/>
+<path d="m150 111-13 44m29-44-10 32m151-32-12 41" stroke="#fffdf5" opacity=".47"/>
+<circle cx="129" cy="236" r="21" fill="#fff8df"/><circle cx="351" cy="236" r="21" fill="#fff8df"/>
+<circle cx="240" cy="241" r="16" fill="#fff8df"/><path d="m232 237 8 9 8-9" fill="none" stroke-width="3"/>
+<rect x="86" y="276" width="308" height="22" rx="11" fill="#fff8df"/><rect x="214" y="268" width="52" height="20" rx="3" fill="#69afa0" stroke-width="4"/>
+<path d="M119 202h22m198 0h22m40 108h-20m-263 0h-20" fill="none" stroke-width="4" stroke-linecap="round"/>
+</g></svg>
